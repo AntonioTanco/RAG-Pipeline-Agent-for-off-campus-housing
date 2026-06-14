@@ -312,7 +312,7 @@ def query_llm(
 # ---------------------------------------------------------------------------
 
 if __name__ == "__main__":
-    from old_ingest import process_all
+    from new_ingest import process_all
 
     # Step 1 – ingest and embed (idempotent)
     print("[generator] Ingesting documents …\n")
