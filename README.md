@@ -52,11 +52,8 @@ While housing around the Rose Hill Campus is affordable no official documentatio
 
 **Chunk size:**
 
-# Oversized chunk safeguard: split any chunk exceeding this word count
-# into numbered parts (planning.md challenge #2/#3).
 MAX_CHUNK_WORDS: int = 300
 
-# Fallback chunking: ~200 words per chunk when no headings are found at all
 FALLBACK_WORDS_PER_CHUNK: int = 200
 
 This is defined by the constants located at the begining of ingest.py this was implemented to solve the challenges outlined in planning.md. The first implementation of ingest.py omitted The Fordham Ram's article completely which contained key information about the realities and neighborhoods Rose Hill students seeked to live in. 
