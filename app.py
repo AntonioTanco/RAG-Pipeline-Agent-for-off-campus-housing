@@ -23,8 +23,8 @@ load_dotenv()  # loads GROQ_API_KEY (and any other vars) from .env
 
 import gradio as gr
 
-from new_generator import embed_and_store, get_collection, query_llm
-from newer_ingest import process_all
+from generator import embed_and_store, get_collection, query_llm
+from ingest import process_all
 
 # ---------------------------------------------------------------------------
 # Configuration
