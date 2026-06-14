@@ -27,6 +27,28 @@ Usage
 
   # or run as a script for a quick sanity-check:
   python ingest.py
+
+NOTES
+_____
+
+Ingestion phase failed to ingest chucks from one article: The Fordham Rams. Only one chuck is being produced
+across almost all documents which leads to me to believe larger than normal chucks are being used for embedding which is
+resulting in poor outputs.
+
+OUTPUT FROM CONSOLE:
+
+[ingest]  Fordham Off-Campus Housing Guide – The Fordham Ram.html   0 chunks  (strategy: —)
+[ingest]  Information and Services for Rose Hill Commuters _ Fordham.html   1 chunks  (strategy: heading_section)
+[ingest]  Off-Campus Shuttle Information _ Fordham.html   1 chunks  (strategy: heading_section)
+[ingest]  Off-Campus Student Info for RH Commuters _ Fordham.html   1 chunks  (strategy: heading_section)
+[ingest]  Rose Hill Campus Commuting Students Association _ Fordham.html   1 chunks  (strategy: heading_section)
+[ingest]  Rose Hill Commuter Assistants _ Fordham.html    4 chunks  (strategy: heading_section)
+[ingest]  Rose Hill Commuters Info - Leases and Landlords _ Fordham.html   1 chunks  (strategy: heading_section)
+[ingest]  Rose Hill Commuters Info - Neighborly Etiquette _ Fordham.html   1 chunks  (strategy: heading_section)
+[ingest]  Rose Hill Commuters Info - Off–Campus Housing Tips _ Fordham.html   1 chunks  (strategy: heading_section)
+[ingest]  Rose Hill Commuters Info - Renters' Insurance _ Fordham.html   1 chunks  (strategy: heading_section)
+
+TOTAL CHUCKS LOADED: 12 CHUNKS 
 """
 
 from __future__ import annotations
