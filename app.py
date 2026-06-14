@@ -93,7 +93,7 @@ def respond(
     except RuntimeError as exc:
         answer = (
             f"⚠️ Knowledge base error: {exc}\n\n"
-            "Try running `python download_docs.py` then `python generator.py` first."
+            "Try running `python download_docs.py` then `python new_generator.py` first."
         )
     except Exception as exc:  # noqa: BLE001
         answer = f"⚠️ Unexpected error: {exc}"
