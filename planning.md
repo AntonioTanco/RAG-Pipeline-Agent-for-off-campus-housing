@@ -111,7 +111,7 @@ Since I found this pattern in all source docs, I want to take full advantage and
 
 1. Missing source or chucks entirely from the "Fordham Off-Campus Housing Guide". This article just so happens to not have the same boiler plate code found in all the other documents.
 
-Planned Fixed: I would need to account for this by evaluating how best to remove not only the boiler plate nav bar but also employ a fixed chucking strategy along side my original chuck by heading strategy. 
+Planned Fixed: I would need to account for this by evaluating how best to remove not only the boiler plate nav bar but also employ a fixed chucking strategy along side my original chuck by heading strategy. This implementation would mean that ingest.py would need to change. 
 
 2. It is possible for heading-based chucks to produce larger than normal chucks depending on how paragraphs are formatted under a heading and/or subheading. This can be addressed by chucking after a chuck reaches a certain length but I have not yet implemented this since I would first need to evaluate that to be the case.
 
@@ -121,7 +121,7 @@ Planned Fix: If I do run into this issue a potential fix would be to still keep 
 
 Planned Fix: I will re-evaluate my planning by using Claude + PiecesOS to build a full picture of what can be the done to ensure I am not only preserving metadata such as heading / subheading but ensure source attribution doesn't become fragmented in the retrieval / generation phase.
 
-This is will likely result in a hybird of the two chucking methods being used by further chucking heading-based chucks into multi-part chucks that still draw from one source document in parts.
+This is will likely result in a hybird of the two chucking methods being used by further chunking heading-based chunks into multi-part chunks that still draw from one source document in parts.
 
 ---
 
