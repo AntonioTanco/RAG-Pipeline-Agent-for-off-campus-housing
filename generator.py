@@ -62,8 +62,8 @@ Rules you must follow:
    contact the Commuter Student Services office at Fordham.
 3. Keep your answer concise and well-organised (short paragraphs preferred).
 4. At the end of every response, include a "**Sources**" section that lists \
-   the URL and heading for each context chunk you actually used. \
-   Format each line as:  • <heading> — <url>
+   the URL and section for each context chunk you actually used. \
+   Format each line as:  • <heading> > <subheading> — <url>
 5. Never repeat the same source twice in the Sources section.
 """
 
@@ -224,8 +224,16 @@ def _build_context_block(chunks: list[dict[str, Any]]) -> str:
     sections: list[str] = []
     for i, chunk in enumerate(chunks, start=1):
         meta = chunk["metadata"]
+        heading = meta.get("heading", "")
+        subheading = meta.get("subheading", "")
+        part = meta.get("part_number", "1")
+        total = meta.get("total_parts", "1")
+
+        location = f"{heading} > {subheading}" if subheading else heading
+        part_label = f" (Part {part}/{total})" if total != "1" else ""
+
         header = (
-            f"[{i}] Heading: {meta.get('heading', 'N/A')} | "
+            f"[{i}] Section: {location}{part_label} | "
             f"Source: {meta.get('url', 'unknown')}"
         )
         sections.append(f"{header}\n{chunk['text']}")
@@ -312,7 +320,7 @@ def query_llm(
 # ---------------------------------------------------------------------------
 
 if __name__ == "__main__":
-    from new_ingest import process_all
+    from ingest import process_all
 
     # Step 1 – ingest and embed (idempotent)
     print("[generator] Ingesting documents …\n")
