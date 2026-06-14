@@ -1,0 +1,13 @@
+[project]
+name = "Fordham University Rose Hill Campus RAG pipeline"
+version = "0.1.0"
+description = "A production RAG Pipeline grounded by official Fordham University sources made to help aid students in finding Off-Campus housing around the Rose Hill Campus area."
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "chromadb>=1.5.9",
+    "gradio>=6.18.0",
+    "groq>=1.4.0",
+    "python-dotenv>=1.2.2",
+    "sentence-transformers>=5.5.1",
+]
